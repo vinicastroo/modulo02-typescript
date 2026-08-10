@@ -1,31 +1,31 @@
-# Módulo 02 - TypeScript (RentX)
+# Module 02 - TypeScript (RentX)
 
-Exercício de estudo do módulo de TypeScript do Ignite (Rocketseat), turma 2021. Implementa parte da API da "RentX" (locadora de carros): cadastro e autenticação de usuário (JWT + bcrypt), upload de avatar, cadastro e listagem de categorias e especificações de carros, e importação de categorias via arquivo CSV. Usa TypeORM com PostgreSQL, injeção de dependência com tsyringe e documentação via Swagger.
+Study exercise from the TypeScript module of Ignite (Rocketseat), 2021 class. Implements part of the "RentX" API (car rental company): user registration and authentication (JWT + bcrypt), avatar upload, registration and listing of car categories and specifications, and category import via CSV file. Uses TypeORM with PostgreSQL, dependency injection with tsyringe, and documentation via Swagger.
 
-## Tecnologias
+## Technologies
 
 - Node.js
 - TypeScript
 - Express + express-async-errors
 - TypeORM + PostgreSQL
-- tsyringe (injeção de dependência)
+- tsyringe (dependency injection)
 - JWT (jsonwebtoken) + bcrypt
-- Multer (upload de arquivos) + csv-parse
-- swagger-ui-express (documentação da API)
+- Multer (file upload) + csv-parse
+- swagger-ui-express (API documentation)
 - Docker / docker-compose
 - ESLint + Prettier
 
-## Como rodar
+## How to run
 
 ```bash
 yarn install
 
-# subir o banco PostgreSQL via Docker
+# start the PostgreSQL database via Docker
 docker-compose up -d
 
-# rodar as migrations
+# run the migrations
 yarn typeorm migration:run
 
-# ambiente de desenvolvimento
+# development environment
 yarn dev
 ```
